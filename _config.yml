@@ -1,0 +1,6 @@
+title: "TensorFlow Deep Learning Cheat Sheet: Layers, Activations, Losses, Optimizers, Regularization and Architectures on One Page"
+description: "TensorFlow deep learning cheat sheet: layers, activation functions, loss functions, optimizers (SGD, Adam, AdamW), learning rate schedules, initialization, normalization, regularization, CNN/RNN/Transformer architectures, formulas, and Keras vs PyTorch equivalents."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
